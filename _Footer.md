@@ -1,3 +1,3 @@
-# ** University of Bojnurd**
+#  University of Bojnurd
 
 ## Optimizing in Industrial Engineering
