@@ -1,1 +1,1 @@
-Welcome to the University-of-Bojnurd wiki!
+# Welcome to the University-of-Bojnurd wiki!
